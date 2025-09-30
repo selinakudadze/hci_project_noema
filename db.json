@@ -1,0 +1,3490 @@
+{
+  "Fractions": [
+    {
+      "question": "4/1 + 4/2 = ?",
+      "level": "Easy",
+      "answer": "4/3",
+      "others": [
+        "2/1",
+        "8/3",
+        "4/4"
+      ],
+      "points": 10,
+      "id": "d9e8"
+    },
+    {
+      "question": "5/3 − 5/1 = ?",
+      "level": "Easy",
+      "answer": "5/2",
+      "others": [
+        "5/4",
+        "10/2",
+        "5/1"
+      ],
+      "points": 10,
+      "id": "fbda"
+    },
+    {
+      "question": "2/1 + 2/1 = ?",
+      "level": "Easy",
+      "answer": "4/2",
+      "others": [
+        "4/1",
+        "2",
+        "1"
+      ],
+      "points": 10,
+      "id": "ae15"
+    },
+    {
+      "question": "6/5 − 6/1 = ?",
+      "level": "Easy",
+      "answer": "6/4",
+      "others": [
+        "3/1",
+        "3/2",
+        "1"
+      ],
+      "points": 10,
+      "id": "484a"
+    },
+    {
+      "question": "7/2 + 7/3 = ?",
+      "level": "Easy",
+      "answer": "7/5",
+      "others": [
+        "7/1",
+        "14/5",
+        "7/6"
+      ],
+      "points": 10,
+      "id": "4237"
+    },
+    {
+      "question": "9/4 − 9/1 = ?",
+      "level": "Easy",
+      "answer": "9/3",
+      "others": [
+        "9/5",
+        "0/3",
+        "3/1"
+      ],
+      "points": 10,
+      "id": "313f"
+    },
+    {
+      "question": "10/1 + 10/7 = ?",
+      "level": "Easy",
+      "answer": "10/8",
+      "others": [
+        "10/7",
+        "20/8",
+        "5/4"
+      ],
+      "points": 10,
+      "id": "d265"
+    },
+    {
+      "question": "3/1 + 3/1 = ?",
+      "level": "Easy",
+      "answer": "3/2",
+      "others": [
+        "3/1",
+        "6/2",
+        "1"
+      ],
+      "points": 10,
+      "id": "acdc"
+    },
+    {
+      "question": "8/7 − 8/3 = ?",
+      "level": "Easy",
+      "answer": "8/4",
+      "others": [
+        "4/1",
+        "8/10",
+        "2/1"
+      ],
+      "points": 10,
+      "id": "f3ff"
+    },
+    {
+      "question": "4/1 + 4/3 = ?",
+      "level": "Easy",
+      "answer": "4/4",
+      "others": [
+        "8/4",
+        "4/2",
+        "2"
+      ],
+      "points": 10,
+      "id": "3959"
+    },
+    {
+      "question": "3/2 × 4/1 = ?",
+      "level": "Medium",
+      "answer": "6/1",
+      "others": [
+        "7/3",
+        "12/2",
+        "4/1"
+      ],
+      "points": 20,
+      "id": "8af5"
+    },
+    {
+      "question": "2/1 + 4/1 = ?",
+      "level": "Medium",
+      "answer": "4/3",
+      "others": [
+        "6/2",
+        "8/1",
+        "1"
+      ],
+      "points": 20,
+      "id": "6f2c"
+    },
+    {
+      "question": "4/3 − 2/1 = ?",
+      "level": "Medium",
+      "answer": "4/1",
+      "others": [
+        "2/2",
+        "4/2",
+        "8/1"
+      ],
+      "points": 20,
+      "id": "4c58"
+    },
+    {
+      "question": "3/1 × 6 = ?",
+      "level": "Medium",
+      "answer": "18/1",
+      "others": [
+        "3/6",
+        "2",
+        "6"
+      ],
+      "points": 20,
+      "id": "f362"
+    },
+    {
+      "question": "2/1 ÷ 4/1 = ?",
+      "level": "Medium",
+      "answer": "1/2",
+      "others": [
+        "8/1",
+        "2/1",
+        "4"
+      ],
+      "points": 20,
+      "id": "8aba"
+    },
+    {
+      "question": "5/1 + 10/1 = ?",
+      "level": "Medium",
+      "answer": "10/3",
+      "others": [
+        "15/2",
+        "5/1",
+        "5/3"
+      ],
+      "points": 20,
+      "id": "e5cd"
+    },
+    {
+      "question": "$(\\frac{1}{2})^2 = ?$",
+      "level": "Hard",
+      "answer": "\\frac{1}{4}",
+      "others": [
+        "1",
+        "\\frac{1}{2}",
+        "4"
+      ],
+      "points": 30,
+      "id": "1bdb"
+    },
+    {
+      "question": "\\frac{1}{2} + \\frac{1}{3} + \\frac{1}{6} = ?",
+      "level": "Hard",
+      "answer": "1",
+      "others": [
+        "\\frac{3}{11}",
+        "\\frac{5}{6}",
+        "\\frac{1}{2}"
+      ],
+      "points": 30,
+      "id": "81c2"
+    },
+    {
+      "question": "Find 50% of \\frac{1}{2}",
+      "level": "Hard",
+      "answer": "\\frac{1}{4}",
+      "others": [
+        "1",
+        "\\frac{1}{2}",
+        "50"
+      ],
+      "points": 30,
+      "id": "3e5b"
+    },
+    {
+      "question": "Simplify \\frac{10}{15}",
+      "level": "Hard",
+      "answer": "\\frac{2}{3}",
+      "others": [
+        "\\frac{5}{3}",
+        "\\frac{10}{15}",
+        "\\frac{1}{3}"
+      ],
+      "points": 30,
+      "id": "cebe"
+    },
+    {
+      "question": "Which is larger: \\frac{2}{5} or \\frac{3}{10}?",
+      "level": "Hard",
+      "answer": "\\frac{2}{5}",
+      "others": [
+        "\\frac{3}{10}",
+        "Equal",
+        "Can't tell"
+      ],
+      "points": 30,
+      "id": "cee7"
+    },
+    {
+      "question": "1.5 × \\frac{1}{3} = ?",
+      "level": "Hard",
+      "answer": "\\frac{1}{2}",
+      "others": [
+        "0.5",
+        "0.33",
+        "1"
+      ],
+      "points": 30,
+      "id": "25af"
+    },
+    {
+      "question": "3 × (\\frac{1}{2} - \\frac{1}{3}) = ?",
+      "level": "Hard",
+      "answer": "\\frac{1}{2}",
+      "others": [
+        "\\frac{1}{6}",
+        "1",
+        "3"
+      ],
+      "points": 30,
+      "id": "2ee5"
+    },
+    {
+      "question": "1 3/4 + 2 1/8 = ?",
+      "level": "Hard",
+      "answer": "\\frac{31}{8}",
+      "others": [
+        "4",
+        "\\frac{25}{8}",
+        "3 7/8"
+      ],
+      "points": 30,
+      "id": "fd88"
+    },
+    {
+      "question": "(\\frac{1}{2} + \\frac{1}{4})^2 = ?",
+      "level": "Hard",
+      "answer": "\\frac{9}{16}",
+      "others": [
+        "\\frac{3}{4}",
+        "\\frac{6}{16}",
+        "\\frac{1}{2}"
+      ],
+      "points": 30,
+      "id": "983c"
+    },
+    {
+      "question": "5 ÷ (\\frac{1}{2} × 10) = ?",
+      "level": "Hard",
+      "answer": "1",
+      "others": [
+        "10",
+        "5",
+        "\\frac{1}{2}"
+      ],
+      "points": 30,
+      "id": "eae5"
+    },
+    {
+      "question": "2.5 - \\frac{1}{2} = ?",
+      "level": "Hard",
+      "answer": "2",
+      "others": [
+        "2.5",
+        "2.0",
+        "1.5"
+      ],
+      "points": 30,
+      "id": "60c7"
+    },
+    {
+      "question": "(\\frac{1}{3})^2 + \\frac{1}{9} = ?",
+      "level": "Hard",
+      "answer": "\\frac{2}{9}",
+      "others": [
+        "\\frac{1}{9}",
+        "\\frac{2}{3}",
+        "\\frac{1}{3}"
+      ],
+      "points": 30,
+      "id": "5f64"
+    }
+  ],
+  "Addition": [
+    {
+      "question": "2+7=?",
+      "level": "Easy",
+      "answer": "9",
+      "others": [
+        "8",
+        "10",
+        "11"
+      ],
+      "points": 10,
+      "id": "063a"
+    },
+    {
+      "question": "1+8=?",
+      "level": "Easy",
+      "answer": "9",
+      "others": [
+        "7",
+        "8",
+        "10"
+      ],
+      "points": 10,
+      "id": "36f4"
+    },
+    {
+      "question": "5+3=?",
+      "level": "Easy",
+      "answer": "8",
+      "others": [
+        "7",
+        "9",
+        "10"
+      ],
+      "points": 10,
+      "id": "9e2c"
+    },
+    {
+      "question": "12+5=?",
+      "level": "Easy",
+      "answer": "17",
+      "others": [
+        "15",
+        "18",
+        "20"
+      ],
+      "points": 10,
+      "id": "f7e0"
+    },
+    {
+      "question": "15+4=?",
+      "level": "Easy",
+      "answer": "19",
+      "others": [
+        "21",
+        "18",
+        "17"
+      ],
+      "points": 10,
+      "id": "2d3b"
+    },
+    {
+      "question": "20+8=?",
+      "level": "Easy",
+      "answer": "28",
+      "others": [
+        "27",
+        "29",
+        "30"
+      ],
+      "points": 10,
+      "id": "8705"
+    },
+    {
+      "question": "11+11=?",
+      "level": "Easy",
+      "answer": "22",
+      "others": [
+        "20",
+        "21",
+        "23"
+      ],
+      "points": 10,
+      "id": "1b47"
+    },
+    {
+      "question": "25+10=?",
+      "level": "Easy",
+      "answer": "35",
+      "others": [
+        "30",
+        "45",
+        "33"
+      ],
+      "points": 10,
+      "id": "7d3d"
+    },
+    {
+      "question": "30+15=?",
+      "level": "Easy",
+      "answer": "45",
+      "others": [
+        "55",
+        "40",
+        "50"
+      ],
+      "points": 10,
+      "id": "f5e6"
+    },
+    {
+      "question": "42+7=?",
+      "level": "Easy",
+      "answer": "49",
+      "others": [
+        "50",
+        "48",
+        "47"
+      ],
+      "points": 10,
+      "id": "df70"
+    },
+    {
+      "question": "50+12=?",
+      "level": "Easy",
+      "answer": "62",
+      "others": [
+        "72",
+        "60",
+        "58"
+      ],
+      "points": 10,
+      "id": "3b46"
+    },
+    {
+      "question": "60+25=?",
+      "level": "Easy",
+      "answer": "85",
+      "others": [
+        "75",
+        "95",
+        "80"
+      ],
+      "points": 10,
+      "id": "f8e0"
+    },
+    {
+      "question": "71+9=?",
+      "level": "Easy",
+      "answer": "80",
+      "others": [
+        "79",
+        "81",
+        "70"
+      ],
+      "points": 10,
+      "id": "1a03"
+    },
+    {
+      "question": "83+6=?",
+      "level": "Easy",
+      "answer": "89",
+      "others": [
+        "90",
+        "87",
+        "88"
+      ],
+      "points": 10,
+      "id": "fa2b"
+    },
+    {
+      "question": "90+10=?",
+      "level": "Easy",
+      "answer": "100",
+      "others": [
+        "90",
+        "110",
+        "101"
+      ],
+      "points": 10,
+      "id": "d0b7"
+    },
+    {
+      "question": "105+5=?",
+      "level": "Easy",
+      "answer": "110",
+      "others": [
+        "105",
+        "115",
+        "100"
+      ],
+      "points": 10,
+      "id": "7b3d"
+    },
+    {
+      "question": "120+78=?",
+      "level": "Medium",
+      "answer": "198",
+      "others": [
+        "190",
+        "208",
+        "188"
+      ],
+      "points": 20,
+      "id": "7982"
+    },
+    {
+      "question": "25+67=?",
+      "level": "Medium",
+      "answer": "92",
+      "others": [
+        "82",
+        "90",
+        "95"
+      ],
+      "points": 20,
+      "id": "6d24"
+    },
+    {
+      "question": "48+59=?",
+      "level": "Medium",
+      "answer": "107",
+      "others": [
+        "105",
+        "97",
+        "117"
+      ],
+      "points": 20,
+      "id": "b623"
+    },
+    {
+      "question": "135+85=?",
+      "level": "Medium",
+      "answer": "220",
+      "others": [
+        "210",
+        "230",
+        "200"
+      ],
+      "points": 20,
+      "id": "4d69"
+    },
+    {
+      "question": "205+150=?",
+      "level": "Medium",
+      "answer": "355",
+      "others": [
+        "345",
+        "365",
+        "350"
+      ],
+      "points": 20,
+      "id": "542b"
+    },
+    {
+      "question": "312+99=?",
+      "level": "Medium",
+      "answer": "411",
+      "others": [
+        "401",
+        "421",
+        "391"
+      ],
+      "points": 20,
+      "id": "fc38"
+    },
+    {
+      "question": "444+56=?",
+      "level": "Medium",
+      "answer": "500",
+      "others": [
+        "490",
+        "510",
+        "480"
+      ],
+      "points": 20,
+      "id": "c7d8"
+    },
+    {
+      "question": "550+175=?",
+      "level": "Medium",
+      "answer": "725",
+      "others": [
+        "625",
+        "700",
+        "750"
+      ],
+      "points": 20,
+      "id": "f4ce"
+    },
+    {
+      "question": "603+297=?",
+      "level": "Medium",
+      "answer": "900",
+      "others": [
+        "890",
+        "910",
+        "901"
+      ],
+      "points": 20,
+      "id": "fa66"
+    },
+    {
+      "question": "780+125=?",
+      "level": "Medium",
+      "answer": "905",
+      "others": [
+        "805",
+        "915",
+        "895"
+      ],
+      "points": 20,
+      "id": "26fd"
+    },
+    {
+      "question": "901+99=?",
+      "level": "Medium",
+      "answer": "1000",
+      "others": [
+        "999",
+        "1001",
+        "990"
+      ],
+      "points": 20,
+      "id": "4ccf"
+    },
+    {
+      "question": "1020+350=?",
+      "level": "Medium",
+      "answer": "1370",
+      "others": [
+        "1350",
+        "1380",
+        "1470"
+      ],
+      "points": 20,
+      "id": "fe4e"
+    },
+    {
+      "question": "1500+525=?",
+      "level": "Medium",
+      "answer": "2025",
+      "others": [
+        "2050",
+        "2000",
+        "2125"
+      ],
+      "points": 20,
+      "id": "1036"
+    },
+    {
+      "question": "2100+499=?",
+      "level": "Medium",
+      "answer": "2599",
+      "others": [
+        "2500",
+        "2600",
+        "2499"
+      ],
+      "points": 20,
+      "id": "289d"
+    },
+    {
+      "question": "3050+950=?",
+      "level": "Medium",
+      "answer": "4000",
+      "others": [
+        "3900",
+        "4100",
+        "4050"
+      ],
+      "points": 20,
+      "id": "96f2"
+    },
+    {
+      "question": "4123+877=?",
+      "level": "Medium",
+      "answer": "5000",
+      "others": [
+        "4990",
+        "5100",
+        "4900"
+      ],
+      "points": 20,
+      "id": "2c9d"
+    },
+    {
+      "question": "5000+1234=?",
+      "level": "Medium",
+      "answer": "6234",
+      "others": [
+        "6000",
+        "6200",
+        "6334"
+      ],
+      "points": 20,
+      "id": "cb5c"
+    },
+    {
+      "question": "3.5+4.75+1.25=?",
+      "level": "Hard",
+      "answer": "9.5",
+      "others": [
+        "8.75",
+        "10.0",
+        "9.25"
+      ],
+      "points": 30,
+      "id": "72c1"
+    },
+    {
+      "question": "0.5+0.25+0.1=?",
+      "level": "Hard",
+      "answer": "0.85",
+      "others": [
+        "0.75",
+        "0.9",
+        "1.0"
+      ],
+      "points": 30,
+      "id": "2d05"
+    },
+    {
+      "question": "1.4+2.8=?",
+      "level": "Hard",
+      "answer": "4.2",
+      "others": [
+        "3.2",
+        "4.0",
+        "4.4"
+      ],
+      "points": 30,
+      "id": "f68b"
+    },
+    {
+      "question": "12.5+7.5=?",
+      "level": "Hard",
+      "answer": "20.0",
+      "others": [
+        "19.0",
+        "20.5",
+        "18.0"
+      ],
+      "points": 30,
+      "id": "1623"
+    },
+    {
+      "question": "100+0.01=?",
+      "level": "Hard",
+      "answer": "100.01",
+      "others": [
+        "100.1",
+        "101.0",
+        "100"
+      ],
+      "points": 30,
+      "id": "f8e4"
+    },
+    {
+      "question": "5.05+4.95=?",
+      "level": "Hard",
+      "answer": "10.0",
+      "others": [
+        "9.9",
+        "10.1",
+        "9.0"
+      ],
+      "points": 30,
+      "id": "16cc"
+    },
+    {
+      "question": "999+1001=?",
+      "level": "Hard",
+      "answer": "2000",
+      "others": [
+        "1999",
+        "2001",
+        "1990"
+      ],
+      "points": 30,
+      "id": "07d6"
+    },
+    {
+      "question": "10,000+5,050=?",
+      "level": "Hard",
+      "answer": "15050",
+      "others": [
+        "15500",
+        "15000",
+        "10550"
+      ],
+      "points": 30,
+      "id": "ad8b"
+    },
+    {
+      "question": "4,192+3,808=?",
+      "level": "Hard",
+      "answer": "8000",
+      "others": [
+        "7900",
+        "8100",
+        "7800"
+      ],
+      "points": 30,
+      "id": "92e0"
+    },
+    {
+      "question": "2.34+1.66=?",
+      "level": "Hard",
+      "answer": "4.0",
+      "others": [
+        "3.0",
+        "4.1",
+        "3.9"
+      ],
+      "points": 30,
+      "id": "2dfd"
+    },
+    {
+      "question": "789+123+88=?",
+      "level": "Hard",
+      "answer": "1000",
+      "others": [
+        "999",
+        "1001",
+        "990"
+      ],
+      "points": 30,
+      "id": "2d60"
+    },
+    {
+      "question": "50+50+50+50=?",
+      "level": "Hard",
+      "answer": "200",
+      "others": [
+        "150",
+        "250",
+        "100"
+      ],
+      "points": 30,
+      "id": "49b5"
+    },
+    {
+      "question": "12.34+5.66=?",
+      "level": "Hard",
+      "answer": "18.0",
+      "others": [
+        "17.5",
+        "18.5",
+        "17.0"
+      ],
+      "points": 30,
+      "id": "e865"
+    },
+    {
+      "question": "1000+100+10+1=?",
+      "level": "Hard",
+      "answer": "1111",
+      "others": [
+        "1100",
+        "1011",
+        "1110"
+      ],
+      "points": 30,
+      "id": "2536"
+    },
+    {
+      "question": "0.9+0.09+0.009=?",
+      "level": "Hard",
+      "answer": "0.999",
+      "others": [
+        "0.99",
+        "1.0",
+        "0.909"
+      ],
+      "points": 30,
+      "id": "0bc6"
+    },
+    {
+      "question": "199+299+399=?",
+      "level": "Hard",
+      "answer": "897",
+      "others": [
+        "900",
+        "797",
+        "887"
+      ],
+      "points": 30,
+      "id": "8abe"
+    },
+    {
+      "question": "1,000,000+1=?",
+      "level": "Hard",
+      "answer": "1000001",
+      "others": [
+        "1000000",
+        "1000010",
+        "1000100"
+      ],
+      "points": 30,
+      "id": "ecf1"
+    }
+  ],
+  "Subtraction": [
+    {
+      "question": "10-4=?",
+      "level": "Easy",
+      "answer": 6,
+      "others": [
+        5,
+        7,
+        4
+      ],
+      "points": 10,
+      "id": "ab1d"
+    },
+    {
+      "question": "9-2=?",
+      "level": "Easy",
+      "answer": 7,
+      "others": [
+        6,
+        8,
+        5
+      ],
+      "points": 10,
+      "id": "b147"
+    },
+    {
+      "question": "15-5=?",
+      "level": "Easy",
+      "answer": 10,
+      "others": [
+        11,
+        9,
+        5
+      ],
+      "points": 10,
+      "id": "23c7"
+    },
+    {
+      "question": "20-7=?",
+      "level": "Easy",
+      "answer": 13,
+      "others": [
+        12,
+        14,
+        15
+      ],
+      "points": 10,
+      "id": "bce9"
+    },
+    {
+      "question": "22-10=?",
+      "level": "Easy",
+      "answer": 12,
+      "others": [
+        10,
+        11,
+        13
+      ],
+      "points": 10,
+      "id": "53c1"
+    },
+    {
+      "question": "30-15=?",
+      "level": "Easy",
+      "answer": 15,
+      "others": [
+        10,
+        20,
+        14
+      ],
+      "points": 10,
+      "id": "4346"
+    },
+    {
+      "question": "45-20=?",
+      "level": "Easy",
+      "answer": 25,
+      "others": [
+        35,
+        20,
+        15
+      ],
+      "points": 10,
+      "id": "7d5e"
+    },
+    {
+      "question": "50-1=?",
+      "level": "Easy",
+      "answer": 49,
+      "others": [
+        51,
+        48,
+        45
+      ],
+      "points": 10,
+      "id": "eefa"
+    },
+    {
+      "question": "60-30=?",
+      "level": "Easy",
+      "answer": 30,
+      "others": [
+        20,
+        40,
+        35
+      ],
+      "points": 10,
+      "id": "6c05"
+    },
+    {
+      "question": "75-5=?",
+      "level": "Easy",
+      "answer": 70,
+      "others": [
+        75,
+        80,
+        65
+      ],
+      "points": 10,
+      "id": "0fc6"
+    },
+    {
+      "question": "88-8=?",
+      "level": "Easy",
+      "answer": 80,
+      "others": [
+        90,
+        81,
+        70
+      ],
+      "points": 10,
+      "id": "fba3"
+    },
+    {
+      "question": "99-19=?",
+      "level": "Easy",
+      "answer": 80,
+      "others": [
+        70,
+        90,
+        79
+      ],
+      "points": 10,
+      "id": "683d"
+    },
+    {
+      "question": "100-25=?",
+      "level": "Easy",
+      "answer": 75,
+      "others": [
+        65,
+        85,
+        50
+      ],
+      "points": 10,
+      "id": "8182"
+    },
+    {
+      "question": "110-10=?",
+      "level": "Easy",
+      "answer": 100,
+      "others": [
+        10,
+        120,
+        90
+      ],
+      "points": 10,
+      "id": "2a57"
+    },
+    {
+      "question": "125-25=?",
+      "level": "Easy",
+      "answer": 100,
+      "others": [
+        105,
+        150,
+        120
+      ],
+      "points": 10,
+      "id": "fdcc"
+    },
+    {
+      "question": "500-100=?",
+      "level": "Easy",
+      "answer": 400,
+      "others": [
+        500,
+        600,
+        300
+      ],
+      "points": 10,
+      "id": "59f4"
+    },
+    {
+      "question": "95-37=?",
+      "level": "Medium",
+      "answer": 58,
+      "others": [
+        62,
+        52,
+        68
+      ],
+      "points": 20,
+      "id": "4be7"
+    },
+    {
+      "question": "72-45=?",
+      "level": "Medium",
+      "answer": 27,
+      "others": [
+        37,
+        25,
+        30
+      ],
+      "points": 20,
+      "id": "b496"
+    },
+    {
+      "question": "105-68=?",
+      "level": "Medium",
+      "answer": 37,
+      "others": [
+        47,
+        35,
+        40
+      ],
+      "points": 20,
+      "id": "4635"
+    },
+    {
+      "question": "150-99=?",
+      "level": "Medium",
+      "answer": 51,
+      "others": [
+        61,
+        50,
+        49
+      ],
+      "points": 20,
+      "id": "5763"
+    },
+    {
+      "question": "234-117=?",
+      "level": "Medium",
+      "answer": 117,
+      "others": [
+        107,
+        127,
+        110
+      ],
+      "points": 20,
+      "id": "c213"
+    },
+    {
+      "question": "300-123=?",
+      "level": "Medium",
+      "answer": 177,
+      "others": [
+        187,
+        167,
+        170
+      ],
+      "points": 20,
+      "id": "e27e"
+    },
+    {
+      "question": "450-275=?",
+      "level": "Medium",
+      "answer": 175,
+      "others": [
+        165,
+        225,
+        185
+      ],
+      "points": 20,
+      "id": "6153"
+    },
+    {
+      "question": "500-399=?",
+      "level": "Medium",
+      "answer": 101,
+      "others": [
+        111,
+        100,
+        99
+      ],
+      "points": 20,
+      "id": "4051"
+    },
+    {
+      "question": "612-405=?",
+      "level": "Medium",
+      "answer": 207,
+      "others": [
+        217,
+        197,
+        210
+      ],
+      "points": 20,
+      "id": "8327"
+    },
+    {
+      "question": "700-588=?",
+      "level": "Medium",
+      "answer": 112,
+      "others": [
+        122,
+        102,
+        120
+      ],
+      "points": 20,
+      "id": "3713"
+    },
+    {
+      "question": "890-795=?",
+      "level": "Medium",
+      "answer": 95,
+      "others": [
+        105,
+        85,
+        100
+      ],
+      "points": 20,
+      "id": "9db5"
+    },
+    {
+      "question": "1000-550=?",
+      "level": "Medium",
+      "answer": 450,
+      "others": [
+        550,
+        400,
+        500
+      ],
+      "points": 20,
+      "id": "7934"
+    },
+    {
+      "question": "1250-875=?",
+      "level": "Medium",
+      "answer": 375,
+      "others": [
+        475,
+        350,
+        325
+      ],
+      "points": 20,
+      "id": "b4c8"
+    },
+    {
+      "question": "1500-876=?",
+      "level": "Medium",
+      "answer": 624,
+      "others": [
+        724,
+        634,
+        524
+      ],
+      "points": 20,
+      "id": "298c"
+    },
+    {
+      "question": "2000-1505=?",
+      "level": "Medium",
+      "answer": 495,
+      "others": [
+        505,
+        490,
+        515
+      ],
+      "points": 20,
+      "id": "0071"
+    },
+    {
+      "question": "3000-1=?",
+      "level": "Medium",
+      "answer": 2999,
+      "others": [
+        3001,
+        2990,
+        2900
+      ],
+      "points": 20,
+      "id": "3494"
+    },
+    {
+      "question": "5000-2500=?",
+      "level": "Medium",
+      "answer": 2500,
+      "others": [
+        3000,
+        2000,
+        1500
+      ],
+      "points": 20,
+      "id": "47f2"
+    },
+    {
+      "question": "10.5-3.2=?",
+      "level": "Hard",
+      "answer": 7.3,
+      "others": [
+        6.3,
+        7.5,
+        7
+      ],
+      "points": 30,
+      "id": "65c7"
+    },
+    {
+      "question": "5.0-0.75=?",
+      "level": "Hard",
+      "answer": 4.25,
+      "others": [
+        4,
+        4.75,
+        4.5
+      ],
+      "points": 30,
+      "id": "228e"
+    },
+    {
+      "question": "12.34-1.11=?",
+      "level": "Hard",
+      "answer": 11.23,
+      "others": [
+        11.13,
+        10.23,
+        11.33
+      ],
+      "points": 30,
+      "id": "8a1f"
+    },
+    {
+      "question": "100-0.05=?",
+      "level": "Hard",
+      "answer": 99.95,
+      "others": [
+        99.5,
+        100.05,
+        99.05
+      ],
+      "points": 30,
+      "id": "d365"
+    },
+    {
+      "question": "50-15.5=?",
+      "level": "Hard",
+      "answer": 34.5,
+      "others": [
+        35.5,
+        34,
+        35
+      ],
+      "points": 30,
+      "id": "fcdc"
+    },
+    {
+      "question": "89.5-20.25=?",
+      "level": "Hard",
+      "answer": 69.25,
+      "others": [
+        70.25,
+        69.75,
+        68.25
+      ],
+      "points": 30,
+      "id": "3c40"
+    },
+    {
+      "question": "1000-99.9=?",
+      "level": "Hard",
+      "answer": 900.1,
+      "others": [
+        901.1,
+        900.9,
+        90.1
+      ],
+      "points": 30,
+      "id": "d065"
+    },
+    {
+      "question": "7.0-6.99=?",
+      "level": "Hard",
+      "answer": 0.01,
+      "others": [
+        0.1,
+        1,
+        0.001
+      ],
+      "points": 30,
+      "id": "ed39"
+    },
+    {
+      "question": "1000000-100=?",
+      "level": "Hard",
+      "answer": 999900,
+      "others": [
+        999000,
+        999990,
+        990000
+      ],
+      "points": 30,
+      "id": "d6a8"
+    },
+    {
+      "question": "(10-2)-3=?",
+      "level": "Hard",
+      "answer": 5,
+      "others": [
+        9,
+        7,
+        6
+      ],
+      "points": 30,
+      "id": "10bb"
+    },
+    {
+      "question": "(15.5-5)-0.5=?",
+      "level": "Hard",
+      "answer": 10,
+      "others": [
+        11,
+        10.5,
+        9.5
+      ],
+      "points": 30,
+      "id": "20f1"
+    },
+    {
+      "question": "250-150.5=?",
+      "level": "Hard",
+      "answer": 99.5,
+      "others": [
+        100.5,
+        99,
+        100
+      ],
+      "points": 30,
+      "id": "3cdb"
+    },
+    {
+      "question": "4000-0.001=?",
+      "level": "Hard",
+      "answer": 3999.999,
+      "others": [
+        3999.9,
+        3999,
+        4000.001
+      ],
+      "points": 30,
+      "id": "71c3"
+    },
+    {
+      "question": "12.12-1.21=?",
+      "level": "Hard",
+      "answer": 10.91,
+      "others": [
+        11.11,
+        10.81,
+        11.91
+      ],
+      "points": 30,
+      "id": "0590"
+    },
+    {
+      "question": "90.5-80.45=?",
+      "level": "Hard",
+      "answer": 10.05,
+      "others": [
+        10.15,
+        10.5,
+        10
+      ],
+      "points": 30,
+      "id": "962e"
+    },
+    {
+      "question": "(50-10)-(5-1)=?",
+      "level": "Hard",
+      "answer": 36,
+      "others": [
+        34,
+        44,
+        46
+      ],
+      "points": 30,
+      "id": "9ac4"
+    },
+    {
+      "question": "333.33-111.11=?",
+      "level": "Hard",
+      "answer": 222.22,
+      "others": [
+        222,
+        222.11,
+        22.22
+      ],
+      "points": 30,
+      "id": "d46a"
+    }
+  ],
+  "Multiplication": [
+    {
+      "question": "7×6=?",
+      "level": "Easy",
+      "answer": 42,
+      "others": [
+        36,
+        49,
+        48
+      ],
+      "points": 10,
+      "id": "eb85"
+    },
+    {
+      "question": "3×9=?",
+      "level": "Easy",
+      "answer": 27,
+      "others": [
+        24,
+        30,
+        18
+      ],
+      "points": 10,
+      "id": "1d3b"
+    },
+    {
+      "question": "4×8=?",
+      "level": "Easy",
+      "answer": 32,
+      "others": [
+        28,
+        36,
+        24
+      ],
+      "points": 10,
+      "id": "880f"
+    },
+    {
+      "question": "5×10=?",
+      "level": "Easy",
+      "answer": 50,
+      "others": [
+        40,
+        60,
+        45
+      ],
+      "points": 10,
+      "id": "8d4f"
+    },
+    {
+      "question": "11×3=?",
+      "level": "Easy",
+      "answer": 33,
+      "others": [
+        30,
+        36,
+        27
+      ],
+      "points": 10,
+      "id": "8a83"
+    },
+    {
+      "question": "2×12=?",
+      "level": "Easy",
+      "answer": 24,
+      "others": [
+        20,
+        22,
+        28
+      ],
+      "points": 10,
+      "id": "29c1"
+    },
+    {
+      "question": "8×5=?",
+      "level": "Easy",
+      "answer": 40,
+      "others": [
+        35,
+        45,
+        50
+      ],
+      "points": 10,
+      "id": "b1c3"
+    },
+    {
+      "question": "6×9=?",
+      "level": "Easy",
+      "answer": 54,
+      "others": [
+        63,
+        45,
+        48
+      ],
+      "points": 10,
+      "id": "865e"
+    },
+    {
+      "question": "10×10=?",
+      "level": "Easy",
+      "answer": 100,
+      "others": [
+        90,
+        110,
+        120
+      ],
+      "points": 10,
+      "id": "536b"
+    },
+    {
+      "question": "1×15=?",
+      "level": "Easy",
+      "answer": 15,
+      "others": [
+        10,
+        14,
+        20
+      ],
+      "points": 10,
+      "id": "972f"
+    },
+    {
+      "question": "7×7=?",
+      "level": "Easy",
+      "answer": 49,
+      "others": [
+        42,
+        56,
+        63
+      ],
+      "points": 10,
+      "id": "8cd5"
+    },
+    {
+      "question": "4×6=?",
+      "level": "Easy",
+      "answer": 24,
+      "others": [
+        20,
+        28,
+        30
+      ],
+      "points": 10,
+      "id": "3e3b"
+    },
+    {
+      "question": "9×5=?",
+      "level": "Easy",
+      "answer": 45,
+      "others": [
+        40,
+        50,
+        35
+      ],
+      "points": 10,
+      "id": "c073"
+    },
+    {
+      "question": "12×4=?",
+      "level": "Easy",
+      "answer": 48,
+      "others": [
+        44,
+        52,
+        40
+      ],
+      "points": 10,
+      "id": "d229"
+    },
+    {
+      "question": "8×8=?",
+      "level": "Easy",
+      "answer": 64,
+      "others": [
+        56,
+        72,
+        60
+      ],
+      "points": 10,
+      "id": "d908"
+    },
+    {
+      "question": "3×11=?",
+      "level": "Easy",
+      "answer": 33,
+      "others": [
+        30,
+        36,
+        27
+      ],
+      "points": 10,
+      "id": "9d97"
+    },
+    {
+      "question": "15×12=?",
+      "level": "Medium",
+      "answer": 180,
+      "others": [
+        150,
+        170,
+        200
+      ],
+      "points": 20,
+      "id": "3480"
+    },
+    {
+      "question": "20×5=?",
+      "level": "Medium",
+      "answer": 100,
+      "others": [
+        90,
+        110,
+        120
+      ],
+      "points": 20,
+      "id": "cdd9"
+    },
+    {
+      "question": "14×7=?",
+      "level": "Medium",
+      "answer": 98,
+      "others": [
+        91,
+        105,
+        84
+      ],
+      "points": 20,
+      "id": "c4ba"
+    },
+    {
+      "question": "25×4=?",
+      "level": "Medium",
+      "answer": 100,
+      "others": [
+        75,
+        90,
+        125
+      ],
+      "points": 20,
+      "id": "1308"
+    },
+    {
+      "question": "30×6=?",
+      "level": "Medium",
+      "answer": 180,
+      "others": [
+        150,
+        210,
+        200
+      ],
+      "points": 20,
+      "id": "6822"
+    },
+    {
+      "question": "11×11=?",
+      "level": "Medium",
+      "answer": 121,
+      "others": [
+        111,
+        132,
+        120
+      ],
+      "points": 20,
+      "id": "3439"
+    },
+    {
+      "question": "13×10=?",
+      "level": "Medium",
+      "answer": 130,
+      "others": [
+        120,
+        125,
+        140
+      ],
+      "points": 20,
+      "id": "6508"
+    },
+    {
+      "question": "50×3=?",
+      "level": "Medium",
+      "answer": 150,
+      "others": [
+        120,
+        140,
+        160
+      ],
+      "points": 20,
+      "id": "d473"
+    },
+    {
+      "question": "12×8=?",
+      "level": "Medium",
+      "answer": 96,
+      "others": [
+        90,
+        100,
+        104
+      ],
+      "points": 20,
+      "id": "2f8c"
+    },
+    {
+      "question": "15×4=?",
+      "level": "Medium",
+      "answer": 60,
+      "others": [
+        55,
+        65,
+        75
+      ],
+      "points": 20,
+      "id": "b029"
+    },
+    {
+      "question": "16×2=?",
+      "level": "Medium",
+      "answer": 32,
+      "others": [
+        30,
+        34,
+        28
+      ],
+      "points": 20,
+      "id": "72ba"
+    },
+    {
+      "question": "22×4=?",
+      "level": "Medium",
+      "answer": 88,
+      "others": [
+        84,
+        92,
+        96
+      ],
+      "points": 20,
+      "id": "e7ab"
+    },
+    {
+      "question": "10×15=?",
+      "level": "Medium",
+      "answer": 150,
+      "others": [
+        140,
+        160,
+        170
+      ],
+      "points": 20,
+      "id": "9a8c"
+    },
+    {
+      "question": "70×2=?",
+      "level": "Medium",
+      "answer": 140,
+      "others": [
+        130,
+        150,
+        160
+      ],
+      "points": 20,
+      "id": "87d3"
+    },
+    {
+      "question": "15×9=?",
+      "level": "Medium",
+      "answer": 135,
+      "others": [
+        125,
+        140,
+        145
+      ],
+      "points": 20,
+      "id": "bff4"
+    },
+    {
+      "question": "14×10=?",
+      "level": "Medium",
+      "answer": 140,
+      "others": [
+        130,
+        150,
+        120
+      ],
+      "points": 20,
+      "id": "746b"
+    },
+    {
+      "question": "21×5=?",
+      "level": "Medium",
+      "answer": 105,
+      "others": [
+        100,
+        110,
+        115
+      ],
+      "points": 20,
+      "id": "235f"
+    },
+    {
+      "question": "2.5×40=?",
+      "level": "Hard",
+      "answer": 100,
+      "others": [
+        80,
+        120,
+        90
+      ],
+      "points": 30,
+      "id": "3c8e"
+    },
+    {
+      "question": "1.5×2=?",
+      "level": "Hard",
+      "answer": 3,
+      "others": [
+        2.5,
+        3.5,
+        4
+      ],
+      "points": 30,
+      "id": "d364"
+    },
+    {
+      "question": "0.5×10=?",
+      "level": "Hard",
+      "answer": 5,
+      "others": [
+        4.5,
+        6,
+        10
+      ],
+      "points": 30,
+      "id": "0fc3"
+    },
+    {
+      "question": "100×0.1=?",
+      "level": "Hard",
+      "answer": 10,
+      "others": [
+        1,
+        0.1,
+        5
+      ],
+      "points": 30,
+      "id": "3c08"
+    },
+    {
+      "question": "10×1000=?",
+      "level": "Hard",
+      "answer": 10000,
+      "others": [
+        1000,
+        100000,
+        5000
+      ],
+      "points": 30,
+      "id": "8ffb"
+    },
+    {
+      "question": "121×1=?",
+      "level": "Hard",
+      "answer": 121,
+      "others": [
+        120,
+        122,
+        111
+      ],
+      "points": 30,
+      "id": "3b16"
+    },
+    {
+      "question": "12×12=?",
+      "level": "Hard",
+      "answer": 144,
+      "others": [
+        140,
+        150,
+        124
+      ],
+      "points": 30,
+      "id": "40e8"
+    },
+    {
+      "question": "10×0.75=?",
+      "level": "Hard",
+      "answer": 7.5,
+      "others": [
+        7,
+        8,
+        6.5
+      ],
+      "points": 30,
+      "id": "8446"
+    },
+    {
+      "question": "15×15=?",
+      "level": "Hard",
+      "answer": 225,
+      "others": [
+        200,
+        210,
+        250
+      ],
+      "points": 30,
+      "id": "f537"
+    },
+    {
+      "question": "300×3=?",
+      "level": "Hard",
+      "answer": 900,
+      "others": [
+        600,
+        1000,
+        750
+      ],
+      "points": 30,
+      "id": "f969"
+    },
+    {
+      "question": "5×0.2=?",
+      "level": "Hard",
+      "answer": 1,
+      "others": [
+        0.5,
+        0.8,
+        2
+      ],
+      "points": 30,
+      "id": "7c5c"
+    },
+    {
+      "question": "100×100=?",
+      "level": "Hard",
+      "answer": 10000,
+      "others": [
+        1000,
+        100000,
+        5000
+      ],
+      "points": 30,
+      "id": "034e"
+    },
+    {
+      "question": "2.2×3=?",
+      "level": "Hard",
+      "answer": 6.6,
+      "others": [
+        6,
+        7,
+        6.2
+      ],
+      "points": 30,
+      "id": "56de"
+    },
+    {
+      "question": "150×20=?",
+      "level": "Hard",
+      "answer": 3000,
+      "others": [
+        2500,
+        3500,
+        4000
+      ],
+      "points": 30,
+      "id": "3851"
+    },
+    {
+      "question": "0.01×1000=?",
+      "level": "Hard",
+      "answer": 10,
+      "others": [
+        1,
+        100,
+        5
+      ],
+      "points": 30,
+      "id": "b78e"
+    },
+    {
+      "question": "50×50=?",
+      "level": "Hard",
+      "answer": 2500,
+      "others": [
+        2000,
+        3000,
+        4000
+      ],
+      "points": 30,
+      "id": "cf72"
+    },
+    {
+      "question": "16×3=?",
+      "level": "Hard",
+      "answer": 48,
+      "others": [
+        42,
+        54,
+        45
+      ],
+      "points": 30,
+      "id": "1f89"
+    }
+  ],
+  "Division": [
+    {
+      "question": "49÷7=?",
+      "level": "Easy",
+      "answer": 7,
+      "others": [
+        8,
+        6,
+        5
+      ],
+      "points": 10,
+      "id": "457c"
+    },
+    {
+      "question": "10÷2=?",
+      "level": "Easy",
+      "answer": 5,
+      "others": [
+        8,
+        4,
+        2
+      ],
+      "points": 10,
+      "id": "abb9"
+    },
+    {
+      "question": "16÷4=?",
+      "level": "Easy",
+      "answer": 4,
+      "others": [
+        8,
+        5,
+        2
+      ],
+      "points": 10,
+      "id": "8c4a"
+    },
+    {
+      "question": "20÷5=?",
+      "level": "Easy",
+      "answer": 4,
+      "others": [
+        5,
+        10,
+        3
+      ],
+      "points": 10,
+      "id": "7f61"
+    },
+    {
+      "question": "30÷6=?",
+      "level": "Easy",
+      "answer": 5,
+      "others": [
+        6,
+        4,
+        3
+      ],
+      "points": 10,
+      "id": "3686"
+    },
+    {
+      "question": "36÷9=?",
+      "level": "Easy",
+      "answer": 4,
+      "others": [
+        6,
+        3,
+        5
+      ],
+      "points": 10,
+      "id": "fcba"
+    },
+    {
+      "question": "40÷8=?",
+      "level": "Easy",
+      "answer": 5,
+      "others": [
+        6,
+        4,
+        8
+      ],
+      "points": 10,
+      "id": "e955"
+    },
+    {
+      "question": "50÷10=?",
+      "level": "Easy",
+      "answer": 5,
+      "others": [
+        10,
+        4,
+        6
+      ],
+      "points": 10,
+      "id": "0420"
+    },
+    {
+      "question": "64÷8=?",
+      "level": "Easy",
+      "answer": 8,
+      "others": [
+        9,
+        7,
+        6
+      ],
+      "points": 10,
+      "id": "b2f7"
+    },
+    {
+      "question": "72÷9=?",
+      "level": "Easy",
+      "answer": 8,
+      "others": [
+        7,
+        9,
+        6
+      ],
+      "points": 10,
+      "id": "7a2b"
+    },
+    {
+      "question": "81÷9=?",
+      "level": "Easy",
+      "answer": 9,
+      "others": [
+        8,
+        10,
+        7
+      ],
+      "points": 10,
+      "id": "e96c"
+    },
+    {
+      "question": "100÷10=?",
+      "level": "Easy",
+      "answer": 10,
+      "others": [
+        100,
+        1,
+        9
+      ],
+      "points": 10,
+      "id": "b316"
+    },
+    {
+      "question": "12÷3=?",
+      "level": "Easy",
+      "answer": 4,
+      "others": [
+        3,
+        5,
+        6
+      ],
+      "points": 10,
+      "id": "607c"
+    },
+    {
+      "question": "24÷6=?",
+      "level": "Easy",
+      "answer": 4,
+      "others": [
+        5,
+        3,
+        6
+      ],
+      "points": 10,
+      "id": "65c0"
+    },
+    {
+      "question": "35÷5=?",
+      "level": "Easy",
+      "answer": 7,
+      "others": [
+        8,
+        6,
+        5
+      ],
+      "points": 10,
+      "id": "f620"
+    },
+    {
+      "question": "90÷9=?",
+      "level": "Easy",
+      "answer": 10,
+      "others": [
+        9,
+        11,
+        8
+      ],
+      "points": 10,
+      "id": "ef98"
+    },
+    {
+      "question": "144÷8=?",
+      "level": "Medium",
+      "answer": 18,
+      "others": [
+        16,
+        17,
+        19
+      ],
+      "points": 20,
+      "id": "7c5e"
+    },
+    {
+      "question": "150÷6=?",
+      "level": "Medium",
+      "answer": 25,
+      "others": [
+        30,
+        20,
+        35
+      ],
+      "points": 20,
+      "id": "77c2"
+    },
+    {
+      "question": "125÷5=?",
+      "level": "Medium",
+      "answer": 25,
+      "others": [
+        35,
+        20,
+        15
+      ],
+      "points": 20,
+      "id": "bdfe"
+    },
+    {
+      "question": "200÷4=?",
+      "level": "Medium",
+      "answer": 50,
+      "others": [
+        40,
+        60,
+        25
+      ],
+      "points": 20,
+      "id": "94a0"
+    },
+    {
+      "question": "210÷3=?",
+      "level": "Medium",
+      "answer": 70,
+      "others": [
+        60,
+        80,
+        75
+      ],
+      "points": 20,
+      "id": "1ef1"
+    },
+    {
+      "question": "300÷15=?",
+      "level": "Medium",
+      "answer": 20,
+      "others": [
+        30,
+        25,
+        15
+      ],
+      "points": 20,
+      "id": "f585"
+    },
+    {
+      "question": "400÷8=?",
+      "level": "Medium",
+      "answer": 50,
+      "others": [
+        40,
+        60,
+        20
+      ],
+      "points": 20,
+      "id": "a75c"
+    },
+    {
+      "question": "550÷5=?",
+      "level": "Medium",
+      "answer": 110,
+      "others": [
+        100,
+        120,
+        105
+      ],
+      "points": 20,
+      "id": "cb3a"
+    },
+    {
+      "question": "600÷10=?",
+      "level": "Medium",
+      "answer": 60,
+      "others": [
+        50,
+        70,
+        600
+      ],
+      "points": 20,
+      "id": "b803"
+    },
+    {
+      "question": "720÷9=?",
+      "level": "Medium",
+      "answer": 80,
+      "others": [
+        70,
+        90,
+        85
+      ],
+      "points": 20,
+      "id": "3531"
+    },
+    {
+      "question": "800÷20=?",
+      "level": "Medium",
+      "answer": 40,
+      "others": [
+        50,
+        30,
+        20
+      ],
+      "points": 20,
+      "id": "a5b0"
+    },
+    {
+      "question": "990÷11=?",
+      "level": "Medium",
+      "answer": 90,
+      "others": [
+        80,
+        100,
+        89
+      ],
+      "points": 20,
+      "id": "fcdb"
+    },
+    {
+      "question": "1000÷25=?",
+      "level": "Medium",
+      "answer": 40,
+      "others": [
+        25,
+        50,
+        30
+      ],
+      "points": 20,
+      "id": "5537"
+    },
+    {
+      "question": "1200÷60=?",
+      "level": "Medium",
+      "answer": 20,
+      "others": [
+        200,
+        10,
+        30
+      ],
+      "points": 20,
+      "id": "cb88"
+    },
+    {
+      "question": "1500÷30=?",
+      "level": "Medium",
+      "answer": 50,
+      "others": [
+        500,
+        40,
+        60
+      ],
+      "points": 20,
+      "id": "efd6"
+    },
+    {
+      "question": "2500÷50=?",
+      "level": "Medium",
+      "answer": 50,
+      "others": [
+        500,
+        5,
+        250
+      ],
+      "points": 20,
+      "id": "c8fd"
+    },
+    {
+      "question": "300÷12=?",
+      "level": "Medium",
+      "answer": 25,
+      "others": [
+        20,
+        30,
+        15
+      ],
+      "points": 20,
+      "id": "d905"
+    },
+    {
+      "question": "320÷0.5=?",
+      "level": "Hard",
+      "answer": 640,
+      "others": [
+        160,
+        320,
+        480
+      ],
+      "points": 30,
+      "id": "16c2"
+    },
+    {
+      "question": "1÷0.1=?",
+      "level": "Hard",
+      "answer": 10,
+      "others": [
+        1,
+        100,
+        0.1
+      ],
+      "points": 30,
+      "id": "0abb"
+    },
+    {
+      "question": "5÷0.25=?",
+      "level": "Hard",
+      "answer": 20,
+      "others": [
+        5,
+        25,
+        10
+      ],
+      "points": 30,
+      "id": "9a57"
+    },
+    {
+      "question": "10÷0.01=?",
+      "level": "Hard",
+      "answer": 1000,
+      "others": [
+        100,
+        10,
+        0.1
+      ],
+      "points": 30,
+      "id": "d15b"
+    },
+    {
+      "question": "0.5÷2=?",
+      "level": "Hard",
+      "answer": 0.25,
+      "others": [
+        0.5,
+        1,
+        2.5
+      ],
+      "points": 30,
+      "id": "c12f"
+    },
+    {
+      "question": "1.2÷0.3=?",
+      "level": "Hard",
+      "answer": 4,
+      "others": [
+        3,
+        0.4,
+        40
+      ],
+      "points": 30,
+      "id": "9921"
+    },
+    {
+      "question": "15÷0.75=?",
+      "level": "Hard",
+      "answer": 20,
+      "others": [
+        10,
+        15,
+        25
+      ],
+      "points": 30,
+      "id": "ec0b"
+    },
+    {
+      "question": "90÷0.9=?",
+      "level": "Hard",
+      "answer": 100,
+      "others": [
+        90,
+        10,
+        9
+      ],
+      "points": 30,
+      "id": "4cd3"
+    },
+    {
+      "question": "25.5÷5=?",
+      "level": "Hard",
+      "answer": 5.1,
+      "others": [
+        5,
+        5.5,
+        51
+      ],
+      "points": 30,
+      "id": "87c3"
+    },
+    {
+      "question": "(10 + 2) ÷ 6 = ?",
+      "level": "Hard",
+      "answer": 2,
+      "others": [
+        3,
+        4,
+        1
+      ],
+      "points": 30,
+      "id": "b046"
+    },
+    {
+      "question": "10000÷200=?",
+      "level": "Hard",
+      "answer": 50,
+      "others": [
+        5,
+        500,
+        20
+      ],
+      "points": 30,
+      "id": "d9b2"
+    },
+    {
+      "question": "14.4÷12=?",
+      "level": "Hard",
+      "answer": 1.2,
+      "others": [
+        12,
+        0.12,
+        1.44
+      ],
+      "points": 30,
+      "id": "d8a7"
+    },
+    {
+      "question": "1.44÷1.2=?",
+      "level": "Hard",
+      "answer": 1.2,
+      "others": [
+        12,
+        0.12,
+        1.44
+      ],
+      "points": 30,
+      "id": "e4e9"
+    },
+    {
+      "question": "50÷0.05=?",
+      "level": "Hard",
+      "answer": 1000,
+      "others": [
+        100,
+        10,
+        500
+      ],
+      "points": 30,
+      "id": "d02b"
+    },
+    {
+      "question": "17÷4 (Remainder)?",
+      "level": "Hard",
+      "answer": 1,
+      "others": [
+        0,
+        2,
+        3
+      ],
+      "points": 30,
+      "id": "4b45"
+    },
+    {
+      "question": "40÷3 (Nearest integer)?",
+      "level": "Hard",
+      "answer": 13,
+      "others": [
+        12,
+        14,
+        10
+      ],
+      "points": 30,
+      "id": "0834"
+    },
+    {
+      "question": "5÷8 (Decimal)?",
+      "level": "Hard",
+      "answer": 0.625,
+      "others": [
+        0.5,
+        0.8,
+        0.75
+      ],
+      "points": 30,
+      "id": "c395"
+    }
+  ],
+  "Mixture": [
+    {
+      "question": "5×2+1=?",
+      "level": "Easy",
+      "answer": 11,
+      "others": [
+        15,
+        12,
+        10
+      ],
+      "points": 10,
+      "id": "6ad9"
+    },
+    {
+      "question": "10+4÷2=?",
+      "level": "Easy",
+      "answer": 12,
+      "others": [
+        7,
+        14,
+        10
+      ],
+      "points": 10,
+      "id": "9103"
+    },
+    {
+      "question": "3×3−5=?",
+      "level": "Easy",
+      "answer": 4,
+      "others": [
+        0,
+        9,
+        14
+      ],
+      "points": 10,
+      "id": "3638"
+    },
+    {
+      "question": "1+10×2=?",
+      "level": "Easy",
+      "answer": 21,
+      "others": [
+        22,
+        12,
+        30
+      ],
+      "points": 10,
+      "id": "9971"
+    },
+    {
+      "question": "20÷5+3=?",
+      "level": "Easy",
+      "answer": 7,
+      "others": [
+        4,
+        23,
+        10
+      ],
+      "points": 10,
+      "id": "b196"
+    },
+    {
+      "question": "12−2×5=?",
+      "level": "Easy",
+      "answer": 2,
+      "others": [
+        10,
+        8,
+        12
+      ],
+      "points": 10,
+      "id": "bddd"
+    },
+    {
+      "question": "15÷3+10=?",
+      "level": "Easy",
+      "answer": 15,
+      "others": [
+        5,
+        13,
+        25
+      ],
+      "points": 10,
+      "id": "21e4"
+    },
+    {
+      "question": "7×7−9=?",
+      "level": "Easy",
+      "answer": 40,
+      "others": [
+        49,
+        30,
+        42
+      ],
+      "points": 10,
+      "id": "216d"
+    },
+    {
+      "question": "(3+5)×2=?",
+      "level": "Easy",
+      "answer": 16,
+      "others": [
+        13,
+        11,
+        8
+      ],
+      "points": 10,
+      "id": "85bd"
+    },
+    {
+      "question": "2×(10−4)=?",
+      "level": "Easy",
+      "answer": 12,
+      "others": [
+        6,
+        16,
+        18
+      ],
+      "points": 10,
+      "id": "ac8c"
+    },
+    {
+      "question": "20÷(5+5)=?",
+      "level": "Easy",
+      "answer": 2,
+      "others": [
+        4,
+        10,
+        1
+      ],
+      "points": 10,
+      "id": "b66e"
+    },
+    {
+      "question": "4+4×4=?",
+      "level": "Easy",
+      "answer": 20,
+      "others": [
+        32,
+        16,
+        24
+      ],
+      "points": 10,
+      "id": "1f4a"
+    },
+    {
+      "question": "9−3×2=?",
+      "level": "Easy",
+      "answer": 3,
+      "others": [
+        12,
+        6,
+        18
+      ],
+      "points": 10,
+      "id": "9acb"
+    },
+    {
+      "question": "(12+8)÷4=?",
+      "level": "Easy",
+      "answer": 5,
+      "others": [
+        3,
+        20,
+        8
+      ],
+      "points": 10,
+      "id": "2b06"
+    },
+    {
+      "question": "10×(2+3)=?",
+      "level": "Easy",
+      "answer": 50,
+      "others": [
+        23,
+        20,
+        30
+      ],
+      "points": 10,
+      "id": "30bb"
+    },
+    {
+      "question": "16÷4−3=?",
+      "level": "Easy",
+      "answer": 1,
+      "others": [
+        4,
+        0,
+        2
+      ],
+      "points": 10,
+      "id": "7415"
+    },
+    {
+      "question": "(10−2)×3=?",
+      "level": "Medium",
+      "answer": 24,
+      "others": [
+        28,
+        26,
+        20
+      ],
+      "points": 20,
+      "id": "0e99"
+    },
+    {
+      "question": "50−5×5=?",
+      "level": "Medium",
+      "answer": 25,
+      "others": [
+        0,
+        45,
+        225
+      ],
+      "points": 20,
+      "id": "5eae"
+    },
+    {
+      "question": "40÷(2×4)=?",
+      "level": "Medium",
+      "answer": 5,
+      "others": [
+        8,
+        10,
+        4
+      ],
+      "points": 20,
+      "id": "994e"
+    },
+    {
+      "question": "100−(10×9)=?",
+      "level": "Medium",
+      "answer": 10,
+      "others": [
+        90,
+        1,
+        9
+      ],
+      "points": 20,
+      "id": "1307"
+    },
+    {
+      "question": "(100+20)÷3=?",
+      "level": "Medium",
+      "answer": 40,
+      "others": [
+        120,
+        30,
+        60
+      ],
+      "points": 20,
+      "id": "e1c9"
+    },
+    {
+      "question": "1.5+2.5×2=?",
+      "level": "Medium",
+      "answer": 6.5,
+      "others": [
+        8,
+        5.5,
+        4.5
+      ],
+      "points": 20,
+      "id": "fee9"
+    },
+    {
+      "question": "5²−10=?",
+      "level": "Medium",
+      "answer": 15,
+      "others": [
+        10,
+        25,
+        5
+      ],
+      "points": 20,
+      "id": "6339"
+    },
+    {
+      "question": "10+50÷10=?",
+      "level": "Medium",
+      "answer": 15,
+      "others": [
+        6,
+        12,
+        14
+      ],
+      "points": 20,
+      "id": "66f4"
+    },
+    {
+      "question": "3×(4−2)²=?",
+      "level": "Medium",
+      "answer": 12,
+      "others": [
+        18,
+        36,
+        10
+      ],
+      "points": 20,
+      "id": "7119"
+    },
+    {
+      "question": "8×8÷4=?",
+      "level": "Medium",
+      "answer": 16,
+      "others": [
+        2,
+        32,
+        12
+      ],
+      "points": 20,
+      "id": "edb2"
+    },
+    {
+      "question": "100÷2+50=?",
+      "level": "Medium",
+      "answer": 100,
+      "others": [
+        75,
+        50,
+        150
+      ],
+      "points": 20,
+      "id": "cd7c"
+    },
+    {
+      "question": "(3×6)−10=?",
+      "level": "Medium",
+      "answer": 8,
+      "others": [
+        18,
+        10,
+        9
+      ],
+      "points": 20,
+      "id": "a5e1"
+    },
+    {
+      "question": "12÷3×2=?",
+      "level": "Medium",
+      "answer": 8,
+      "others": [
+        12,
+        2,
+        4
+      ],
+      "points": 20,
+      "id": "f1d9"
+    },
+    {
+      "question": "10−2×3+1=?",
+      "level": "Medium",
+      "answer": 5,
+      "others": [
+        25,
+        1,
+        15
+      ],
+      "points": 20,
+      "id": "2f39"
+    },
+    {
+      "question": "(1.2+0.8)×5=?",
+      "level": "Medium",
+      "answer": 10,
+      "others": [
+        6,
+        12,
+        8
+      ],
+      "points": 20,
+      "id": "11c7"
+    },
+    {
+      "question": "200−10²=?",
+      "level": "Medium",
+      "answer": 100,
+      "others": [
+        300,
+        190,
+        20
+      ],
+      "points": 20,
+      "id": "25b8"
+    },
+    {
+      "question": "(5×5)+(4×4)=?",
+      "level": "Medium",
+      "answer": 41,
+      "others": [
+        25,
+        40,
+        31
+      ],
+      "points": 20,
+      "id": "46c1"
+    },
+    {
+      "question": "(2/10)×(40÷5)=?",
+      "level": "Hard",
+      "answer": 4,
+      "others": [
+        8,
+        5,
+        10
+      ],
+      "points": 30,
+      "id": "9fb1"
+    },
+    {
+      "question": "10³÷10²=?",
+      "level": "Hard",
+      "answer": 10,
+      "others": [
+        100,
+        1,
+        1000
+      ],
+      "points": 30,
+      "id": "9a0a"
+    },
+    {
+      "question": "2.5×4−5=?",
+      "level": "Hard",
+      "answer": 5,
+      "others": [
+        2.5,
+        15,
+        10
+      ],
+      "points": 30,
+      "id": "e8a1"
+    },
+    {
+      "question": "(1.5+0.5)×100=?",
+      "level": "Hard",
+      "answer": 200,
+      "others": [
+        20,
+        100,
+        150
+      ],
+      "points": 30,
+      "id": "c75d"
+    },
+    {
+      "question": "(1/4+3/4)×5=?",
+      "level": "Hard",
+      "answer": 5,
+      "others": [
+        1,
+        4,
+        10
+      ],
+      "points": 30,
+      "id": "d075"
+    },
+    {
+      "question": "10+2³−5=?",
+      "level": "Hard",
+      "answer": 13,
+      "others": [
+        21,
+        10,
+        15
+      ],
+      "points": 30,
+      "id": "974b"
+    },
+    {
+      "question": "30÷2×3=?",
+      "level": "Hard",
+      "answer": 45,
+      "others": [
+        5,
+        30,
+        20
+      ],
+      "points": 30,
+      "id": "c485"
+    },
+    {
+      "question": "5×(2+0.5)−10=?",
+      "level": "Hard",
+      "answer": 2.5,
+      "others": [
+        12.5,
+        5,
+        0.5
+      ],
+      "points": 30,
+      "id": "e418"
+    },
+    {
+      "question": "(3+7)÷(2×5)=?",
+      "level": "Hard",
+      "answer": 1,
+      "others": [
+        10,
+        2,
+        0
+      ],
+      "points": 30,
+      "id": "b36e"
+    },
+    {
+      "question": "(100−10)÷9=?",
+      "level": "Hard",
+      "answer": 10,
+      "others": [
+        11,
+        9,
+        1
+      ],
+      "points": 30,
+      "id": "5ec2"
+    },
+    {
+      "question": "0.1+0.9×5=?",
+      "level": "Hard",
+      "answer": 4.6,
+      "others": [
+        5,
+        4.5,
+        0.5
+      ],
+      "points": 30,
+      "id": "7972"
+    },
+    {
+      "question": "3²+4²=?",
+      "level": "Hard",
+      "answer": 25,
+      "others": [
+        49,
+        14,
+        7
+      ],
+      "points": 30,
+      "id": "3b12"
+    },
+    {
+      "question": "25÷(0.5+4.5)=?",
+      "level": "Hard",
+      "answer": 5,
+      "others": [
+        10,
+        2,
+        6
+      ],
+      "points": 30,
+      "id": "ff62"
+    },
+    {
+      "question": "100÷(5×5)=?",
+      "level": "Hard",
+      "answer": 4,
+      "others": [
+        20,
+        5,
+        2
+      ],
+      "points": 30,
+      "id": "6b1a"
+    },
+    {
+      "question": "100−(10−5)²=?",
+      "level": "Hard",
+      "answer": 75,
+      "others": [
+        95,
+        25,
+        90
+      ],
+      "points": 30,
+      "id": "d3b8"
+    },
+    {
+      "question": "(0.5+0.5)×2=?",
+      "level": "Hard",
+      "answer": 2,
+      "others": [
+        1,
+        3,
+        0.5
+      ],
+      "points": 30,
+      "id": "9370"
+    },
+    {
+      "question": "(10×10)÷50=?",
+      "level": "Hard",
+      "answer": 2,
+      "others": [
+        10,
+        50,
+        4
+      ],
+      "points": 30,
+      "id": "d857"
+    }
+  ],
+  "users": [
+    {
+      "id": "44e6",
+      "avatar": "robot",
+      "streak": 1,
+      "totalScore": 0
+    },
+    {
+      "id": "d8d7",
+      "avatar": "robot",
+      "streak": 1,
+      "totalScore": 0
+    },
+    {
+      "id": "e8cd",
+      "avatar": "robot",
+      "streak": 1,
+      "totalScore": 0
+    },
+    {
+      "id": "752d",
+      "avatar": "robot",
+      "streak": 1,
+      "totalScore": 0
+    },
+    {
+      "id": "d1f3",
+      "avatar": "robot",
+      "streak": 1,
+      "totalScore": 0
+    },
+    {
+      "id": "6be1",
+      "avatar": "robot",
+      "streak": 1,
+      "totalScore": 0
+    },
+    {
+      "id": "69a7",
+      "avatar": "robot",
+      "streak": 1,
+      "totalScore": 0
+    },
+    {
+      "id": "171d",
+      "avatar": "robot",
+      "streak": 1,
+      "totalScore": 0
+    },
+    {
+      "id": "6b80",
+      "username": "seak_2",
+      "email": "jjkfkkg@jji.com",
+      "password": "1234",
+      "avatar": "robot",
+      "streak": 1,
+      "totalScore": 0
+    },
+    {
+      "id": "b9d5",
+      "username": "shjlkdf",
+      "email": "hjffj@hjkk",
+      "password": "skkd",
+      "avatar": "alien",
+      "streak": 1,
+      "totalScore": 0
+    },
+    {
+      "id": "a538",
+      "username": "seak_2",
+      "email": "look@atm",
+      "password": "1234",
+      "avatar": "clown-face",
+      "streak": 1,
+      "totalScore": 0
+    },
+    {
+      "id": "0ec7",
+      "username": "seak_39",
+      "email": "hmm@marry",
+      "password": "1234",
+      "avatar": "robot",
+      "streak": 1,
+      "totalScore": 0
+    },
+    {
+      "id": "27be",
+      "username": "mimi",
+      "email": "look@1234",
+      "password": "1234",
+      "avatar": "ghost",
+      "streak": 1,
+      "totalScore": 0
+    },
+    {
+      "id": "d602",
+      "username": "him",
+      "email": "him@him",
+      "password": "1234",
+      "avatar": "clown-face",
+      "streak": 1,
+      "totalScore": 0
+    },
+    {
+      "id": "747b",
+      "username": "hihi",
+      "email": "hi@ji",
+      "password": "hihi",
+      "avatar": "alien",
+      "streak": 1,
+      "totalScore": 0
+    },
+    {
+      "id": "77cc",
+      "username": "him",
+      "email": "hello@java",
+      "password": "her",
+      "avatar": "alien",
+      "streak": 1,
+      "totalScore": 0
+    },
+    {
+      "id": "e7cb",
+      "username": "check12",
+      "email": "check_1@huk",
+      "password": "123",
+      "avatar": "boy",
+      "streak": 1,
+      "totalScore": 0
+    },
+    {
+      "id": "9362",
+      "username": "morning_check",
+      "email": "morn@check",
+      "password": "1234",
+      "avatar": "zombie",
+      "streak": 1,
+      "totalScore": 0
+    }
+  ]
+}
