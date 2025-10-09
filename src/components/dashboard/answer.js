@@ -1,10 +1,21 @@
-export default function Answer({ other }) {
-    return (
-        <div className=" bg-gray-200 p-5 m-2 ml-0 rounded-md hover:border-2 hover:border-orange-300 hover:bg-orange-50 mt-5 w-full">
-            <div type='checkbox' className="rounded-md bg-orange-200">
-            </div>
+export default function Answer({ answer, hasanswered, selected }) {
+    const baseStyle = 'p-5 m-2 ml-0 rounded-md mt-5 w-full transition-all duration-200 cursor-pointer'
 
-            <p>{other}</p>
+    let answeredStyle = "bg-orange-100  hover:bg-orange-200"
+
+    if (selected) {
+        answeredStyle = "bg-gradient-to-r from-orange-400 to-orange-500 text-white "
+    } else {
+        answeredStyle = "bg-orange-100 hover:bg-orange-200"
+    }
+    return (
+        <div className={`${baseStyle} ${answeredStyle}`} >
+            {/*  hover:border-2 hover:border-orange-300 hover:bg-orange-50 */}
+            <div className="flex items-center justify-between ">
+
+                <p>{answer}</p>
+
+            </div>
         </div>
     )
 }

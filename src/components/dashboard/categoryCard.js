@@ -13,7 +13,7 @@ export default function Card({ imageurl, color }) {
     return (
         <div className="p-2 w-full rounded-md bg-cover bg-right-top bg-orange-100" style={{ backgroundImage: "url('/mathBg.png')" }} >
             <div>
-                <FontAwesomeIcon icon={iconToImage[imageurl]} style={{ color: color }} className="w-full sm:text-md sm:h-32  rounded-lg" alt={`MATH CARD`} />
+                {/* <FontAwesomeIcon icon={iconToImage[imageurl]} style={{ color: color }} className="w-full sm:text-md sm:h-32  rounded-lg" alt={`MATH CARD`} /> */}
             </div>
 
 

@@ -18,10 +18,18 @@ export default function MathProvider({ children }) {
         'ghost': '👻'
 
     }
+    const accomplishmentPaths = {
+        "good": 'celebrate',
+        "bad": 'failure'
+    }
 
-    const [userPassword, setUserPassword] = useState('');
+
     const [userAvatar, setUserAvatar] = useState('');
-    const [score, setScore] = useState('');
+    const [score, setScore] = useState(0);
+    const [questionNumber, setQuestionNumber] = useState(0);
+    const [remTime, setRemTime] = useState(false);
+    const [totalScore, setTotalScore] = useState(0);
+
 
     const [users, setUsers] = useState([{
         username: "",
@@ -69,13 +77,44 @@ export default function MathProvider({ children }) {
         points: 0
 
     }])
+    const [fractions, setFractions] = useState([{
+        question: "",
+        level: "",
+        answer: 0,
+        others: [],
+        points: 0
+
+    }])
+
+    const [loggedInUser, setLoggedInUser] = useState({});
+    const loginLogic = (currentUser) => {
+        localStorage.setItem('currentuser', JSON.stringify(currentUser))
+        setLoggedInUser(currentUser);
+    }
+
+    const logoutLogic = () => {
+        localStorage.removeItem('currentuser');
+        setLoggedInUser(null);
+    }
 
     useEffect(() => {
-        const storedUser = localStorage.getItem('currentuserpassword');
+        const storedUser = localStorage.getItem('currentuser');
         if (storedUser) {
-            setUserPassword(JSON.parse(storedUser));
+            try {
+                const userData = JSON.parse(storedUser)
+                if (userData) {
+                    setLoggedInUser(userData);
+                } else {
+                    throw new Error('Error parsing user data')
+                }
+            } catch (error) {
+                console.log("Failed to persist login details")
+                localStorage.removeItem('currentuser');
+                setLoggedInUser(null)
+            }
+
         }
-    })
+    }, [])
 
     useEffect(() => {
         async function getAdditionQuestions() {
@@ -88,7 +127,7 @@ export default function MathProvider({ children }) {
 
                 const result = await response.json();
                 setAddition(result);
-                console.log(result);
+                // console.log(result);
             } catch (error) {
                 console.log(error.message);
             }
@@ -108,7 +147,7 @@ export default function MathProvider({ children }) {
 
                 const result = await response.json();
                 setSubtraction(result);
-                console.log(result);
+                // console.log(result);
             } catch (error) {
                 console.log(error.message);
             }
@@ -127,7 +166,7 @@ export default function MathProvider({ children }) {
 
                 const result = await response.json();
                 setMultiplication(result);
-                console.log(result);
+                // console.log(result);
             } catch (error) {
                 console.log(error.message);
             }
@@ -146,7 +185,7 @@ export default function MathProvider({ children }) {
 
                 const result = await response.json();
                 setDivision(result);
-                console.log(result);
+                // console.log(result);
             } catch (error) {
                 console.log(error.message);
             }
@@ -165,12 +204,31 @@ export default function MathProvider({ children }) {
 
                 const result = await response.json();
                 setMixture(result);
-                console.log(result);
+                // console.log(result);
             } catch (error) {
                 console.log(error.message);
             }
         }
         getMixtureQuestions();
+    }, [])
+
+    useEffect(() => {
+        async function getFractionsQuestions() {
+            const url = 'http://localhost:3000/Fractions';
+            try {
+                const response = await fetch(url);
+                if (!response.ok) {
+                    throw new Error(`Response Status: ${response.status}`);
+                }
+
+                const result = await response.json();
+                setFractions(result);
+                // console.log(result);
+            } catch (error) {
+                console.log(error.message);
+            }
+        }
+        getFractionsQuestions();
     }, [])
 
     useEffect(() => {
@@ -185,7 +243,7 @@ export default function MathProvider({ children }) {
                 const result = await response.json();
                 setUsers(result);
                 // setUserEmail(result['email']);//stores the email for further data persistance
-                console.log(result);
+                // console.log(result);
             } catch (error) {
                 console.log(error.message);
             }
@@ -199,19 +257,30 @@ export default function MathProvider({ children }) {
         subtraction,
         division,
         mixture,
+        fractions,
         users,
-        userPassword,
+        loggedInUser,
         userAvatar,
         avatars,
         score,
+        questionNumber,
+        remTime,
+        accomplishmentPaths,
+        totalScore,
         setAddition,
         setMultiplication,
         setSubtraction,
         setDivision,
         setMixture,
-        setUserPassword,
+        setFractions,
+        setLoggedInUser,
         setUserAvatar,
-        setScore
+        setScore,
+        loginLogic,
+        logoutLogic,
+        setQuestionNumber,
+        setRemTime,
+        setTotalScore
     }
     return (
         <MathContext.Provider value={contextValue}>

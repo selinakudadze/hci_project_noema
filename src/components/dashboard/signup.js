@@ -9,7 +9,7 @@ export default function Signup() {
     const [userName, setUserName] = useState("")
 
     const navigate = useNavigate();
-    const { userPassword, setUserPassword } = useContext(MathContext);
+    const { logoutLogic, loginLogic, loggedInUser, setLoggedInUser } = useContext(MathContext);
 
     const handleSubmit = (e) => {
         ;
@@ -25,10 +25,10 @@ export default function Signup() {
     }
 
     return (
-        <div className=" w-full flex flex-col  ml-48 items-center justify-center">
+        <div className=" lg:w-1/2 sm:w-full flex flex-col items-center justify-center border-2 border-orange-200 rounded-md sm:p-10  sm:m-12 lg:ml-32 lg:mr-32  ">
             <div className="mb-16">
-                <p className="text-center text-4xl text-orange-600">Welcome to NOEMA</p>
-                <h2 className="text-center text-3xl">Signup</h2>
+                <p className="text-center text-4xl text-orange-600 font-bold">Welcome to NOEMA</p>
+                <h2 className="text-center text-3xl font-bold">Signup</h2>
             </div>
 
             <form onSubmit={handleSubmit} className="w-[35%] grid grid-rows-3 gap-5 mt-0">
@@ -38,7 +38,7 @@ export default function Signup() {
                     value={email}
                     onChange={(e) => { setEmail(e.target.value) }}
                     required
-                    className="border-2 rounded-md w-full hover:border-orange-400 h-10"
+                    className="border-2 rounded-md w-full focus:ring-2 focus:ring-orange-400 focus:outline-none h-10 pl-2"
                 />
 
                 <input
@@ -47,16 +47,16 @@ export default function Signup() {
                     value={userName}
                     onChange={(e) => { setUserName(e.target.value) }}
                     required
-                    className="border-2 rounded-md w-full hover:border-orange-400 h-10"
+                    className="border-2 rounded-md w-full focus:ring-2 focus:ring-orange-400 focus:outline-none h-10 pl-2"
                 />
 
                 <input
                     type="password"
                     placeholder="Enter password"
                     value={password}
-                    onChange={(e) => { setPassword(e.target.value); setUserPassword(e.target.value) }}
+                    onChange={(e) => { setPassword(e.target.value); }}
                     required
-                    className="border-2 rounded-md w-full hover:border-orange-400 h-10"
+                    className="border-2 rounded-md w-full focus:ring-2 focus:ring-orange-400 focus:outline-none h-10 pl-2"
                 />
 
                 <input
@@ -65,14 +65,13 @@ export default function Signup() {
                     value={confirmPassword}
                     onChange={(e) => {
                         setConfirmPassword(e.target.value)
-                        setUserPassword(e.target.value)
 
                     }}
                     required
-                    className="border-2 rounded-md w-full hover:border-orange-400 h-10"
+                    className="border-2 rounded-md w-full focus:ring-2 focus:ring-orange-400 focus:outline-none h-10 pl-2"
                 />
 
-                <button type="submit" className="text-xl w-full border-2 rounded-xl bg-orange-700 text-white">Signup</button>
+                <button type="submit" className="text-xl w-full border-2 rounded-xl bg-orange-700 text-white py-2">Signup</button>
                 <Link to="/">
                     <p className="text-center text-orange-500 font-bold"><span className="text-black font-normal">OR</span> Login</p>
                 </Link>

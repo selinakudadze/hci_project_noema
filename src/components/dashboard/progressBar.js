@@ -1,9 +1,9 @@
 import { useState, useEffect } from "react";
 
 
-export default function MyProgressBar() {
+export default function MyProgressBar({ questionNum, totalQuestions }) {
     // (current/total)
-    const progress = Math.round(0.2 * 100);
+    const progress = Math.round(((questionNum + 1) / totalQuestions) * 100);
 
 
     return (

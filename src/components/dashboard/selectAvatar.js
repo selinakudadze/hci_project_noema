@@ -1,11 +1,14 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useContext } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
+import { MathContext } from '../../context/mathContext';
 
 export default function SelectAvatar() {
 
     const navigate = useNavigate();
     const location = useLocation();
     const signUpData = location.state || {}
+    const { logoutLogic, loginLogic, loggedInUser, setLoggedInUser, avatars } = useContext(MathContext);
+
 
     const User = {
         username: '',
@@ -18,7 +21,7 @@ export default function SelectAvatar() {
 
     const [user, setUser] = useState(User);
 
-    const handleSubmit = (avatarName) => {
+    const handleSubmit = async (avatarName) => {
         const userProfile = {
             username: signUpData.username,
             email: signUpData.email,
@@ -27,9 +30,15 @@ export default function SelectAvatar() {
             streak: 1,
             totalScore: 0
         };
-        setUser(userProfile);
-        postNewUser(userProfile);
-        navigate('/home', userProfile)
+        // setUser(userProfile);
+        try {
+            const createdUser = await postNewUser(userProfile);
+            loginLogic(createdUser)
+            navigate('/home')
+        } catch (error) {
+            console.log("Signup failed: ", error)
+        }
+
 
     }
 
@@ -49,10 +58,12 @@ export default function SelectAvatar() {
             }
 
             const result = await response.json();
+            return result;
 
             console.log(result);
         } catch (error) {
             console.log(error.message);
+            throw error;
         }
     }
     // postNewUser();
